@@ -48,7 +48,7 @@ sudo udevadm control --reload && sudo udevadm trigger
 
 ```bash
 groupadd -f input
-usermod -a -G input $USER
+sudo usermod -a -G input $USER
 ```
 
 5. Restart the computer
