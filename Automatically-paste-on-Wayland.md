@@ -9,7 +9,7 @@ There are multiple options to paste the emojis automatically on Wayland.
 >
 > (Granted, we have been using Xorg for years, which did not have these guidelines and we where fine with it)
 
-Automatically paste content on other apps is not possibile on Wayland without an additiona configuration.
+Automatically paste content on other apps is not possibile on Wayland without an additional configuration.
 
 Smile relies on [dotool](https://sr.ht/~geb/dotool/), which is way easier to set-up compared to alternatives like `ydotool`.
 
