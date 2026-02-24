@@ -1,1 +1,2 @@
-Welcome to the smile wiki!
+Documentation has been moved here:
+https://smile.mijorus.it/docs/overview/
